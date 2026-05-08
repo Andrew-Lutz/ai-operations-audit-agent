@@ -1,0 +1,4 @@
+category,ticket_count,waste_count,avg_wait_hours,avg_touches,waste_rate_pct
+Card Dispute,6,5,28.8,3.5,83.3
+Loan Application,4,3,21.1,2.75,75.0
+Fraud Alert,11,8,19.6,2.82,72.7

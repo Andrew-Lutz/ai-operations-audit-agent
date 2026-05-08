@@ -1,0 +1,51 @@
+ticket_id,account_id,category,agent,status,created_at,resolved_at,wait_hours,touch_count,notes,is_rework,is_long_wait,is_duplicate_touch,has_waste,waste_type
+TKT-1020,ACC-116,KYC / AML Review,Agent_C,Escalated,2024-01-01 13:00:00,2024-01-02 11:12:00,22.2,2,Duplicate of earlier ticket,False,False,False,False,None
+TKT-1032,ACC-117,Branch Complaint,Agent_B,Resolved,2024-01-02 09:00:00,2024-01-03 06:30:00,21.5,1,System timeout during processing,False,False,False,False,None
+TKT-1040,ACC-102,Loan Application,Agent_E,Resolved,2024-01-02 15:00:00,2024-01-04 13:00:00,46.0,3,Transferred between departments twice,True,True,False,True,Rework
+TKT-1035,ACC-106,Branch Complaint,Agent_C,Resolved,2024-01-08 08:00:00,2024-01-08 16:00:00,8.0,4,Resolved on first contact,True,False,False,True,Rework
+TKT-1026,ACC-120,Wire Transfer,Agent_D,Resolved,2024-01-08 11:00:00,2024-01-09 04:48:00,17.8,4,Transferred between departments twice,True,False,False,True,Rework
+TKT-1047,ACC-103,Branch Complaint,Agent_G,Escalated,2024-01-10 10:00:00,2024-01-10 22:18:00,12.3,3,,True,False,False,True,Rework
+TKT-1009,ACC-120,Wire Transfer,Agent_E,Escalated,2024-01-10 10:00:00,2024-01-11 09:06:00,23.1,5,,True,False,False,True,Rework
+TKT-1007,ACC-109,Fraud Alert,Agent_A,Escalated,2024-01-11 11:00:00,2024-01-11 15:36:00,4.6,3,Transferred between departments twice,True,False,False,True,Rework
+TKT-1045,ACC-101,Branch Complaint,Agent_E,Closed - No Action,2024-01-12 14:00:00,2024-01-13 07:30:00,17.5,4,Awaiting compliance sign-off,True,False,False,True,Rework
+TKT-1004,ACC-110,Card Dispute,Agent_C,Resolved,2024-01-14 09:00:00,2024-01-14 18:48:00,9.8,3,Manual data entry required,True,False,False,True,Rework
+TKT-1008,ACC-111,Password Reset,Agent_E,Resolved,2024-01-21 13:00:00,2024-01-21 18:48:00,5.8,1,Resolved on first contact,False,False,False,False,None
+TKT-1001,ACC-102,Fraud Alert,Agent_G,Resolved,2024-01-28 11:00:00,2024-01-29 01:30:00,14.5,2,,False,False,False,False,None
+TKT-1000,ACC-107,Fraud Alert,Agent_A,Escalated,2024-01-29 10:00:00,2024-01-30 11:42:00,25.7,3,Transferred between departments twice,True,False,False,True,Rework
+TKT-1021,ACC-109,Account Inquiry,Agent_B,Closed - No Action,2024-01-31 08:00:00,2024-02-01 23:36:00,39.6,2,System timeout during processing,False,True,False,True,Long Wait
+TKT-1039,ACC-110,KYC / AML Review,Agent_E,Resolved,2024-01-31 12:00:00,2024-02-01 01:00:00,13.0,3,Manual data entry required,True,False,False,True,Rework
+TKT-1030,ACC-103,Account Inquiry,Agent_G,Escalated,2024-02-01 11:00:00,2024-02-02 04:54:00,17.9,4,System timeout during processing,True,False,False,True,Rework
+TKT-1005,ACC-119,Fraud Alert,Agent_F,Pending,2024-02-03 08:00:00,2024-02-03 15:12:00,7.2,2,Duplicate of earlier ticket,False,False,False,False,None
+TKT-1043,ACC-104,Card Dispute,Agent_B,Closed - No Action,2024-02-03 09:00:00,2024-02-04 22:42:00,37.7,3,Transferred between departments twice,True,True,False,True,Rework
+TKT-1018,ACC-100,Card Dispute,Agent_G,Resolved,2024-02-03 10:00:00,2024-02-04 13:48:00,27.8,3,,True,False,False,True,Rework
+TKT-1017,ACC-117,Account Inquiry,Agent_B,Escalated,2024-02-04 13:00:00,2024-02-04 17:00:00,4.0,3,Transferred between departments twice,True,False,False,True,Rework
+TKT-1027,ACC-107,Account Inquiry,Agent_F,Resolved,2024-02-05 15:00:00,2024-02-06 03:36:00,12.6,3,System timeout during processing,True,False,False,True,Rework
+TKT-1042,ACC-117,KYC / AML Review,Agent_E,Resolved,2024-02-08 08:00:00,2024-02-08 18:30:00,10.5,2,,False,False,False,False,None
+TKT-1025,ACC-102,Branch Complaint,Agent_B,Resolved,2024-02-13 08:00:00,2024-02-14 18:30:00,34.5,1,,False,False,False,False,None
+TKT-1044,ACC-106,Loan Application,Agent_E,Resolved,2024-02-13 11:00:00,2024-02-13 15:06:00,4.1,2,Awaiting compliance sign-off,False,False,False,False,None
+TKT-1041,ACC-104,Fraud Alert,Agent_D,Escalated,2024-02-14 09:00:00,2024-02-15 17:24:00,32.4,4,System timeout during processing,True,False,False,True,Rework
+TKT-1049,ACC-101,Card Dispute,Agent_F,Pending,2024-02-15 11:00:00,2024-02-16 20:12:00,33.2,6,System timeout during processing,True,False,False,True,Rework
+TKT-1024,ACC-120,Wire Transfer,Agent_E,Resolved,2024-02-17 15:00:00,2024-02-17 16:36:00,1.6,1,,False,False,False,False,None
+TKT-1012,ACC-115,Wire Transfer,Agent_F,Resolved,2024-02-20 15:00:00,2024-02-21 04:24:00,13.4,3,Customer called back; same issue,True,False,False,True,Rework
+TKT-1033,ACC-106,Loan Application,Agent_G,Resolved,2024-02-21 08:00:00,2024-02-22 04:48:00,20.8,3,Customer called back; same issue,True,False,False,True,Rework
+TKT-1011,ACC-110,Account Inquiry,Agent_D,Pending,2024-02-21 12:00:00,2024-02-25 03:06:00,87.1,2,Transferred between departments twice,False,True,False,True,Long Wait
+TKT-1028,ACC-115,Loan Application,Agent_H,Resolved,2024-02-22 11:00:00,2024-02-23 00:36:00,13.6,3,Transferred between departments twice,True,False,False,True,Rework
+TKT-1002,ACC-117,Account Inquiry,Agent_D,Escalated,2024-02-23 11:00:00,2024-02-24 08:06:00,21.1,2,Duplicate of earlier ticket,False,False,False,False,None
+TKT-1023,ACC-119,Branch Complaint,Agent_C,Resolved,2024-02-24 11:00:00,2024-02-26 18:42:00,55.7,5,,True,True,False,True,Rework
+TKT-1048,ACC-104,Account Inquiry,Agent_F,Escalated,2024-02-25 10:00:00,2024-02-26 06:48:00,20.8,2,Re-opened after initial close,False,False,False,False,None
+TKT-1034,ACC-108,Password Reset,Agent_A,Closed - No Action,2024-02-28 12:00:00,2024-02-29 00:06:00,12.1,4,Manual data entry required,True,False,False,True,Rework
+TKT-1029,ACC-113,Fraud Alert,Agent_G,Resolved,2024-02-29 08:00:00,2024-02-29 19:12:00,11.2,4,Transferred between departments twice,True,False,False,True,Rework
+TKT-1031,ACC-108,Branch Complaint,Agent_C,Resolved,2024-02-29 11:00:00,2024-03-02 02:18:00,39.3,2,Transferred between departments twice,False,True,False,True,Long Wait
+TKT-1014,ACC-104,Password Reset,Agent_F,Resolved,2024-03-06 15:00:00,2024-03-07 23:00:00,32.0,1,Transferred between departments twice,False,False,False,False,None
+TKT-1036,ACC-116,Account Inquiry,Agent_A,Escalated,2024-03-08 10:00:00,2024-03-08 12:54:00,2.9,2,Re-opened after initial close,False,False,False,False,None
+TKT-1016,ACC-114,Password Reset,Agent_G,Escalated,2024-03-08 12:00:00,2024-03-08 18:36:00,6.6,3,,True,False,False,True,Rework
+TKT-1022,ACC-102,Fraud Alert,Agent_B,Escalated,2024-03-09 10:00:00,2024-03-10 20:12:00,34.2,3,Customer called back; same issue,True,False,False,True,Rework
+TKT-1013,ACC-117,Card Dispute,Agent_C,Resolved,2024-03-09 12:00:00,2024-03-10 11:18:00,23.3,2,Manual data entry required,False,False,False,False,None
+TKT-1019,ACC-116,Fraud Alert,Agent_E,Pending,2024-03-18 11:00:00,2024-03-19 23:36:00,36.6,2,Customer called back; same issue,False,True,False,True,Long Wait
+TKT-1038,ACC-101,Fraud Alert,Agent_D,Escalated,2024-03-20 09:00:00,2024-03-21 10:18:00,25.3,2,Manual data entry required,False,False,False,False,None
+TKT-1006,ACC-109,Fraud Alert,Agent_G,Resolved,2024-03-21 13:00:00,2024-03-21 20:18:00,7.3,3,System timeout during processing,True,False,False,True,Rework
+TKT-1010,ACC-108,Wire Transfer,Agent_C,Resolved,2024-03-22 11:00:00,2024-03-22 20:36:00,9.6,1,Resolved on first contact,False,False,False,False,None
+TKT-1046,ACC-104,Account Inquiry,Agent_A,Resolved,2024-03-22 12:00:00,2024-03-22 20:06:00,8.1,5,Customer called back; same issue,True,False,False,True,Rework
+TKT-1037,ACC-102,Fraud Alert,Agent_C,Resolved,2024-03-27 11:00:00,2024-03-28 03:06:00,16.1,3,Manual data entry required,True,False,False,True,Rework
+TKT-1015,ACC-105,Account Inquiry,Agent_B,Resolved,2024-03-28 14:00:00,2024-03-29 09:12:00,19.2,2,Transferred between departments twice,False,False,False,False,None
+TKT-1003,ACC-105,Card Dispute,Agent_A,Pending,2024-03-30 14:00:00,2024-04-01 06:48:00,40.8,4,Resolved on first contact,True,True,False,True,Rework
